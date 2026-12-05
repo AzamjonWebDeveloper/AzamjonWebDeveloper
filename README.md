@@ -16,13 +16,13 @@ Modern, responsive va foydalanuvchi uchun qulay web interfeyslar yarataman
                                                           
 - 💻 Frontend development bilan shug‘ullanaman                                                           
 - ⚛️ React va Redux asosida SPA ilovalar yarataman                                                                                    
-- ⚡️ Vite orqali tezkor va optimallashtirilgan loyihalar qilaman                                                                          
+- ⚡️ Vite orqali tezkor va optimallashtirilgan loyihalar qilaman                                                                                       
 - 🎨 UI/UX va responsive design’ga katta e’tibor beraman                                                        
-- 📚 Doim yangi texnologiyalarni o‘rganama             
--                                                                   
----                                                   
+- 📚 Doim yangi texnologiyalarni o‘rganama                             
+-                                                                                       
+---                                                                          
                                                     
-## 🛠 Tech Stack                                                                                                                                                                                                         
+## 🛠 Tech Stack                                                                                                                                                                                                                                                                
                                                                                                                        
 ### 🌐 Frontend                                                                                                          
 <p>                                                                      
