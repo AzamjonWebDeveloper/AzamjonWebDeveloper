@@ -1,7 +1,6 @@
   <div align="center">
                 
-# 👋 Hello, I'm Azamjon Ergashevm                                                                                                                                                     
-                                                                                                                        
+# 👋 Hello, I'm Azamjon Ergashevm                                                                                                                                                                                                                                                          
 ### 🚀 Frontend Developer | Reac Enthusias                                                                                       
                                                                              
 Modern, responsive va foydalanuvchi uchun qulay web interfeyslar yarataman                                                                                                                                                                                                                               
