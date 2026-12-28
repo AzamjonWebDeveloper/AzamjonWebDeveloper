@@ -1,7 +1,7 @@
   <div align="center">
                                
 # 👋 Hello, I'm Azamjon Ergashevm                                                                                                                    
-### 🚀 Frontend Developer | Reac Enthusias                                                                                                            
+### 🚀 Frontend Developer | Reac Enthusias                                                                                                                       
 Modern, responsive va foydalanuvchi uchun qulay web interfeyslar yarataman                                                                                                                                          
 <img src="https://readme-typing-svg.herokuapp.com?                                                                                                                                                                                                                                                                       font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Frontend+Developer;React+%2B+Redux;Vite+Fast+Projects;Clean+%26+Scalable+Code" />                                                                                             
                                                                    
@@ -25,10 +25,10 @@ Modern, responsive va foydalanuvchi uchun qulay web interfeyslar yarataman
 ---                                
                   
 ## 📂 Projects                 
-
-| Project Name | Description | Tech |                      
-|-------------|-------------|------|                              
-| React Dashboard | Admin panel UI | React, Tailwind |                        
+                    
+| Project Name | Description | Tech |                                         
+|-------------|-------------|------|                                                 
+| React Dashboard | Admin panel UI | React, Tailwind |                                      
 | E-commerce UI | Online shop frontend | React, Redux |                  
 | Landing Pages | Responsive websites | HTML, CSS, JS |              
 
